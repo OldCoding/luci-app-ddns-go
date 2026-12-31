@@ -6,12 +6,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=ddns-go
-PKG_VERSION:=6.18.6
+PKG_VERSION:=7.0.0
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/jeessy2/ddns-go/tar.gz/v$(PKG_VERSION)?
-PKG_HASH:=3ec9cd188bbcdd19fb7a5986e7424f00f3513adc4b808b7aac1f01dd28a3e84d
+PKG_HASH:=e59961648217881b9a16f4e7da298670e323ce5dc50f00fd3a97ebbb0b4995b9
 
 PKG_LICENSE:=MIT
 PKG_LICENSE_FILES:=LICENSE
@@ -21,7 +21,7 @@ PKG_BUILD_DEPENDS:=golang/host
 PKG_BUILD_PARALLEL:=1
 PKG_BUILD_FLAGS:=no-mips16
 
-GO_PKG:=github.com/jeessy2/ddns-go/v6
+GO_PKG:=github.com/jeessy2/ddns-go/v7
 GO_PKG_LDFLAGS_X:=main.Version=$(PKG_VERSION)
 GO_PKG_LDFLAGS:=$(GO_PKG_LDFLAGS_X)
 
