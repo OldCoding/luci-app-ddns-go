@@ -6,12 +6,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=ddns-go
-PKG_VERSION:=7.0.3
+PKG_VERSION:=7.0.4
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/jeessy2/ddns-go/tar.gz/v$(PKG_VERSION)?
-PKG_HASH:=bfa6a1ed78eb69d6743fe3465893ccaf3f732dae6a454dd484e76fa4b295ce6a
+PKG_HASH:=3733c7cbf4f9da1a04d224d61f1822a4be6cd7a58f4949cb8ac97965f8a1e173
 
 PKG_LICENSE:=MIT
 PKG_LICENSE_FILES:=LICENSE
